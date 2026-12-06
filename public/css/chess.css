@@ -2,7 +2,7 @@
     width: 400px;
     height: 400px;
     margin: 20px auto;
-    border: 2px solid #333;
+    /* border: 2px solid #333; */
     display: grid;
     grid-template-columns: repeat(8, 1fr);
   }
@@ -23,7 +23,7 @@
   }
   #game-ct li:nth-child(odd) li:nth-child(even),
   #game-ct li:nth-child(even) li:nth-child(odd) {
-    background-color: #b58863;
+    background-color: #c436bc;
   }
   #game-ct li:nth-child(even) li:nth-child(even),
   #game-ct li:nth-child(odd) li:nth-child(odd) {
@@ -33,7 +33,7 @@
 
 
 .piece {
-    background-image: url('/images/chess_sprite_transparent.png');
+    background-image: url('../images/chess_sprite_transparent.png');
     background-repeat: no-repeat;
     background-size: 600% 200%;
 }
@@ -107,7 +107,7 @@
     left: -5px;
     right: -5px;
     bottom: -5px;
-    border: 2px solid #00ff00;
+    border: 2px solid #49258d;
     border-radius: 5px;
     pointer-events: none;
 }

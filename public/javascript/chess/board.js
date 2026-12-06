@@ -29,7 +29,6 @@ Board.prototype.generateBoardDom = function(config){
 Board.prototype.getClickedBlock = function(clickEvent){
     // Get the clicked block
     const clickedCell = clickEvent.target.closest('li');
-        
     if (clickedCell) {
         // Extract row and column from data attributes
         const row = clickedCell.getAttribute('data-row');
@@ -60,11 +59,15 @@ Board.prototype.clearSelection = function(){
 Board.prototype.boardClicked = function(event){    
     this.clearSelection();    
     const clickedCell = this.getClickedBlock(event);
-    const selectedPiece = this.getPieceAt(clickedCell)
+    const selectedPiece = this.getPieceAt(clickedCell);
+
+    console.log(selectedPiece);
+    
     if(selectedPiece){
         //Add 'selected' class to the clicked piece    
         this.selectPiece(event.target, selectedPiece);
     }else{
+        console.log(clickedCell)
         //update position of the selected piece to new position
         if(this.selectedPiece){
             this.selectedPiece.moveTo(clickedCell);        
